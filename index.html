@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Хрустяша — 100% натуральное сушёное лёгкое говяжье для собак</title>
+  <meta name="description" content="Настоящая польза в каждом кусочке. 100% натуральное сушёное лёгкое говяжье для ваших собак. Бережная сушка, честный состав. Доставка по всей России." />
+
+  <!-- Шрифты Nunito и Montserrat для дружелюбной и читаемой типографики -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFBF5',
+            creamDark: '#F6EDE0',
+            craft: '#EFE2D0',
+            terra: {
+              DEFAULT: '#E06D1B',
+              dark: '#C8580D',
+              light: '#FDF0E4'
+            },
+            choco: {
+              DEFAULT: '#2C1810',
+              muted: '#5D4438',
+              light: '#8A6F62'
+            },
+            mint: {
+              DEFAULT: '#4D8B86',
+              light: '#E6F2F1'
+            },
+            leaf: {
+              DEFAULT: '#4A8C3F',
+              light: '#EAF5E8'
+            }
+          },
+          fontFamily: {
+            sans: ['Nunito', 'sans-serif'],
+            display: ['Montserrat', 'sans-serif']
+          },
+          boxShadow: {
+            warm: '0 14px 35px -10px rgba(44, 24, 16, 0.10)',
+            warmLg: '0 22px 50px -12px rgba(44, 24, 16, 0.16)',
+            terra: '0 10px 25px -5px rgba(224, 109, 27, 0.42)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Плавные анимации и фоновые текстуры */
+    body {
+      background-color: #FFFBF5;
+      color: #2C1810;
+      overflow-x: hidden;
+    }
+
+    .kraft-dots {
+      background-image: radial-gradient(rgba(44, 24, 16, 0.06) 1.25px, transparent 1.25px);
+      background-size: 22px 22px;
+    }
+
+    .hero-blob {
+      border-radius: 44% 56% 52% 48% / 48% 43% 57% 52%;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(1deg); }
+    }
+
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    /* Стили для аккордеона FAQ */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+    .faq-item.open .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background-color: #E06D1B;
+      color: #FFFFFF;
+    }
+
+    /* Скрытие скроллбара в слайдере */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-terra selection:text-white">
+
+  <!-- ==================== ШАПКА САЙТА (HEADER) ==================== -->
+  <header id="header" class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-choco/10 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Логотип + Название -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-choco bg-white shadow-sm group-hover:scale-105 transition-transform">
+            <img
+              src="IMG_9101.jpg"
+              alt="Логотип Хрустяша — улыбающийся мопс"
+              class="w-full h-full object-cover"
+              onerror="this.src='https://placehold.co/120x120/E06D1B/FFFFFF?text=Хрустяша'"
+            />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-black text-xl sm:text-2xl tracking-tight text-choco leading-none group-hover:text-terra transition-colors">
+              ХРУСТЯША
+            </span>
+            <span class="text-xs font-bold text-leaf tracking-wide mt-0.5">
+              100% говяжье лёгкое
+            </span>
+          </div>
+        </a>
+
+        <!-- Десктопная навигация -->
+        <nav class="hidden lg:flex items-center gap-7 text-[15px] font-bold text-choco-muted">
+          <a href="#about" class="hover:text-terra transition-colors py-2">О продукте</a>
+          <a href="#production" class="hover:text-terra transition-colors py-2">Производство</a>
+          <a href="#catalog" class="hover:text-terra transition-colors py-2">Форматы и цены</a>
+          <a href="#reviews" class="hover:text-terra transition-colors py-2">Отзывы</a>
+          <a href="#delivery" class="hover:text-terra transition-colors py-2">Доставка</a>
+          <a href="#faq" class="hover:text-terra transition-colors py-2">Частые вопросы</a>
+        </nav>
+
+        <!-- Кнопка быстрого заказа + Мобильное меню -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            type="button"
+            onclick="openOrderModal('СТАНДАРТ (300 г)', 749)"
+            class="inline-flex items-center gap-2 bg-terra hover:bg-terra-dark text-white font-bold text-sm sm:text-base px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl shadow-terra transition-all active:scale-95 cursor-pointer"
+          >
+            <!-- Иконка чата -->
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+            <span class="hidden sm:inline">Заказать в мессенджер</span>
+            <span class="sm:hidden">Заказать</span>
+          </button>
+
+          <!-- Кнопка мобильного меню -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Открыть меню"
+            class="lg:hidden p-2.5 rounded-xl bg-creamDark text-choco hover:bg-craft transition-colors"
+          >
+            <svg id="burger-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Выпадающее мобильное меню -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-5 pt-2 border-t border-choco/10">
+        <nav class="flex flex-col space-y-2 text-base font-bold text-choco">
+          <a href="#about" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-creamDark transition-colors">О продукте</a>
+          <a href="#production" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-creamDark transition-colors">Производство</a>
+          <a href="#catalog" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-creamDark transition-colors">Форматы и цены</a>
+          <a href="#reviews" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-creamDark transition-colors">Отзывы</a>
+          <a href="#delivery" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-creamDark transition-colors">Доставка</a>
+          <a href="#faq" class="mobile-nav-link px-3 py-2.5 rounded-xl hover:bg-creamDark transition-colors">Частые вопросы</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 1. ГЛАВНЫЙ ЭКРАН (HERO SECTION) ==================== -->
+    <section class="relative pt-8 pb-16 sm:pt-12 sm:pb-24 lg:py-24 overflow-hidden kraft-dots">
+      <!-- Декоративные мягкие пятна -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-terra/10 rounded-full blur-3xl"></div>
+      <div class="pointer-events-none absolute top-1/2 -left-24 w-80 h-80 bg-mint/15 rounded-full blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Левая колонка: Тексты и призыв -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <!-- Плашка 100% Говядина · Без химии -->
+            <div class="inline-flex items-center gap-2 bg-leaf-light border border-leaf/25 text-leaf font-extrabold text-xs sm:text-sm px-4 py-2 rounded-full mb-6 shadow-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-leaf animate-pulse"></span>
+              <span>100% Говядина · Без химии</span>
+            </div>
+
+            <!-- Заголовок H1 -->
+            <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[54px] text-choco leading-[1.12] tracking-tight mb-6">
+              Настоящая польза в&nbsp;<span class="text-terra relative inline-block">
+                каждом кусочке
+                <svg class="w-full h-3 -mt-1 text-terra/35" viewBox="0 0 200 12" fill="none" preserveAspectRatio="none">
+                  <path d="M2 9C55 2 145 2 198 9" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+
+            <!-- Подзаголовок -->
+            <p class="text-lg sm:text-xl text-choco-muted font-medium leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+              100% натуральное сушёное лёгкое говяжье для ваших собак. Бережная сушка, честный состав и хруст, который они так любят. Без соли, сахара и консервантов.
+            </p>
+
+            <!-- Кнопка CTA -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a
+                href="#catalog"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-terra hover:bg-terra-dark text-white font-display font-extrabold text-base sm:text-lg px-8 py-4 sm:py-5 rounded-2xl shadow-terra transition-all hover:-translate-y-0.5 active:translate-y-0"
+              >
+                <span>Выбрать формат лакомства</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Микро-текст под кнопкой -->
+            <div class="mt-4 flex items-center justify-center lg:justify-start gap-2 text-sm font-bold text-choco-light">
+              <svg class="w-4 h-4 text-mint shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              <span>Доставка по всей России · Оплата при получении</span>
+            </div>
+
+            <!-- Мини-факты доверия -->
+            <div class="mt-10 pt-8 border-t border-choco/10 grid grid-cols-3 gap-3 sm:gap-6 max-w-lg mx-auto lg:mx-0">
+              <div class="bg-white/80 rounded-2xl p-3 sm:p-4 border border-choco/5 shadow-sm">
+                <div class="font-display font-black text-xl sm:text-2xl text-terra">100%</div>
+                <div class="text-xs sm:text-sm font-bold text-choco-muted mt-0.5">говяжье лёгкое</div>
+              </div>
+              <div class="bg-white/80 rounded-2xl p-3 sm:p-4 border border-choco/5 shadow-sm">
+                <div class="font-display font-black text-xl sm:text-2xl text-mint">0%</div>
+                <div class="text-xs sm:text-sm font-bold text-choco-muted mt-0.5">соли и добавок</div>
+              </div>
+              <div class="bg-white/80 rounded-2xl p-3 sm:p-4 border border-choco/5 shadow-sm">
+                <div class="font-display font-black text-xl sm:text-2xl text-leaf">6 мес.</div>
+                <div class="text-xs sm:text-sm font-bold text-choco-muted mt-0.5">в зип-пакете</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Правая колонка: Теплая композиция с фото упаковки IMG_9121.png -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-md">
+              <!-- Фоновый теплый круг / подложка -->
+              <div class="absolute inset-4 bg-gradient-to-br from-terra/25 via-mint/20 to-craft hero-blob -rotate-3 scale-105"></div>
+
+              <!-- Карточка с реальным фото упаковки -->
+              <div class="relative bg-white p-3.5 sm:p-4 rounded-[2rem] border-2 border-choco/15 shadow-warmLg animate-float">
+                <div class="relative rounded-[1.5rem] overflow-hidden aspect-[4/5] bg-creamDark">
+                  <img
+                    src="IMG_9121.png"
+                    alt="Упаковка натурального сушёного говяжьего лёгкого Хрустяша в зип-пакете на деревянном столе"
+                    class="w-full h-full object-cover object-center"
+                    onerror="this.src='https://placehold.co/600x750/EFE2D0/2C1810?text=Хрустяша+100%25+Говяжье+лёгкое'"
+                  />
+                  <!-- Градиент снизу для подписи -->
+                  <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-choco/75 via-choco/25 to-transparent"></div>
+                  <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                    <div>
+                      <p class="text-xs uppercase tracking-wider font-extrabold text-amber-200">Честный продукт</p>
+                      <p class="font-display font-bold text-base sm:text-lg">Видно каждый кусочек</p>
+                    </div>
+                    <span class="bg-leaf text-white text-xs font-extrabold px-3 py-1.5 rounded-full shadow">
+                      Бережная сушка
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Плавающий фирменный стикер с логотипом мопса -->
+              <div class="absolute -bottom-5 -left-3 sm:-left-6 bg-white p-2 rounded-full shadow-warmLg border-2 border-choco flex items-center gap-2.5 pr-4">
+                <img
+                  src="IMG_9101.jpg"
+                  alt="Мопс Хрустяша"
+                  class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover"
+                  onerror="this.src='https://placehold.co/80x80/E06D1B/FFFFFF?text=Мопс'"
+                />
+                <div>
+                  <div class="font-display font-black text-xs sm:text-sm text-choco leading-tight">Хруст, который</div>
+                  <div class="font-bold text-xs text-terra">обожают собаки!</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. О ПРОДУКТЕ / ПРЕИМУЩЕСТВА ==================== -->
+    <section id="about" class="py-16 sm:py-24 bg-creamDark/65 border-y border-choco/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Заголовок блока -->
+        <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
+          <span class="inline-block text-xs sm:text-sm font-extrabold uppercase tracking-widest text-terra bg-terra-light px-4 py-1.5 rounded-full mb-3">
+            Польза и качество
+          </span>
+          <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-[42px] text-choco leading-tight mb-5">
+            Почему заботливые владельцы выбирают «Хрустяшу»?
+          </h2>
+          <p class="text-base sm:text-lg text-choco-muted leading-relaxed font-medium">
+            Мы верим, что ваши питомцы заслуживают только самого качественного и полезного. Поэтому в основе наших лакомств — только 100% говяжье лёгкое. Это не просто ингредиент, это осознанный выбор в пользу здоровья и долголетия ваших хвостиков.
+          </p>
+        </div>
+
+        <!-- Сетка преимуществ (6 карточек) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Карточка 1 -->
+          <div class="bg-white rounded-3xl p-7 border border-choco/10 shadow-warm hover:-translate-y-1 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-leaf-light flex items-center justify-center text-3xl mb-5 shadow-inner">
+              🌿
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-2.5">
+              Честный состав
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Никакой соли, сахара, консервантов, красителей или скрытых «усилителей вкуса».
+            </p>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="bg-white rounded-3xl p-7 border border-choco/10 shadow-warm hover:-translate-y-1 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-terra-light flex items-center justify-center text-3xl mb-5 shadow-inner">
+              💪
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-2.5">
+              Здоровое сердце и мышцы
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Лёгкое богато легкоусвояемым белком и железом, поддерживает уровень гемоглобина.
+            </p>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="bg-white rounded-3xl p-7 border border-choco/10 shadow-warm hover:-translate-y-1 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-mint-light flex items-center justify-center text-3xl mb-5 shadow-inner">
+              ⚖️
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-2.5">
+              Забота о фигуре
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Низкокалорийное лакомство — идеально для собак с лишним весом или на диете.
+            </p>
+          </div>
+
+          <!-- Карточка 4 -->
+          <div class="bg-white rounded-3xl p-7 border border-choco/10 shadow-warm hover:-translate-y-1 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-amber-100/80 flex items-center justify-center text-3xl mb-5 shadow-inner">
+              🦷
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-2.5">
+              Легко и бережно
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Легко усваивается, не нагружает ЖКТ. Приятно хрустит и легко ломается на маленькие кусочки.
+            </p>
+          </div>
+
+          <!-- Карточка 5 -->
+          <div class="bg-white rounded-3xl p-7 border border-choco/10 shadow-warm hover:-translate-y-1 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-terra-light flex items-center justify-center text-3xl mb-5 shadow-inner">
+              🎓
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-2.5">
+              Идеально для дрессировки
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Сильный натуральный аромат отлично мотивирует собаку, а ломать кусочки можно прямо в руке.
+            </p>
+          </div>
+
+          <!-- Карточка 6 -->
+          <div class="bg-white rounded-3xl p-7 border border-choco/10 shadow-warm hover:-translate-y-1 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-mint-light flex items-center justify-center text-3xl mb-5 shadow-inner">
+              📦
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-2.5">
+              Удобное хранение
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Герметичный зип-пакет сохраняет свежесть и аромат без холодильника.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. БЛОК «ЗАКУЛИСЬЕ» (НАШЕ ПРОИЗВОДСТВО) ==================== -->
+    <section id="production" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-14">
+          <div class="lg:col-span-6">
+            <span class="inline-block text-xs sm:text-sm font-extrabold uppercase tracking-widest text-mint bg-mint-light px-4 py-1.5 rounded-full mb-3">
+              Наше производство
+            </span>
+            <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-[42px] text-choco leading-tight mb-6">
+              Как рождается «Хрустяша»?
+            </h2>
+            <div class="space-y-4 text-base sm:text-lg text-choco-muted leading-relaxed">
+              <p>
+                Для нас забота о питомцах — это ежедневный труд и большая ответственность. Мы не используем массовое промышленное производство с химией.
+              </p>
+              <p>
+                Мы берем свежее мясо, нарезаем и бережно сушим его при щадящих температурах. Время и правильный подход делают свое дело: мясо становится хрустящим, сохраняя максимум пользы и тот самый натуральный аромат, от которого у собак текут слюнки.
+              </p>
+              <p class="font-extrabold text-choco bg-creamDark/90 border-l-4 border-terra px-5 py-3.5 rounded-r-2xl">
+                Никакой магии — только мясо, время и наша искренняя любовь к животным.
+              </p>
+            </div>
+          </div>
+
+          <!-- Визуальный акцент крупным планом -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-[2rem] overflow-hidden border-2 border-choco/15 shadow-warmLg bg-creamDark">
+              <img
+                src="IMG_9122.jpg"
+                alt="Крупный план кусочков сушёного говяжьего лёгкого Хрустяша в упаковке"
+                class="w-full h-80 sm:h-96 object-cover object-center scale-105 hover:scale-110 transition-transform duration-700"
+                onerror="this.src='https://placehold.co/800x500/EFE2D0/2C1810?text=Процесс+бережной+сушки'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-choco/80 via-choco/20 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-7 sm:left-7 sm:right-7 text-white">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="bg-terra text-white text-xs font-extrabold px-3 py-1 rounded-full">Контроль каждой партии</span>
+                  <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full">Без отбеливания и дыма</span>
+                </div>
+                <p class="font-display font-bold text-lg sm:text-xl">
+                  Пористая, воздушная структура — хрустит и легко делится на порции
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 этапа производства -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Этап 1 -->
+          <div class="relative bg-white rounded-3xl p-6 sm:p-7 border border-choco/10 shadow-warm">
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl bg-terra text-white font-display font-black text-lg flex items-center justify-center shadow-terra">
+                01
+              </span>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-leaf bg-leaf-light px-3 py-1 rounded-full">
+                Свежее сырьё
+              </span>
+            </div>
+            <div class="rounded-2xl overflow-hidden h-44 mb-5 bg-creamDark relative">
+              <img
+                src="IMG_9123.jpg"
+                alt="Отборное свежее говяжье лёгкое и ручная нарезка"
+                class="w-full h-full object-cover object-top scale-125"
+              />
+              <div class="absolute inset-0 bg-choco/15"></div>
+            </div>
+            <h3 class="font-display font-extrabold text-lg sm:text-xl text-choco mb-2">
+              Отборное свежее говяжье лёгкое и ручная нарезка
+            </h3>
+            <p class="text-sm sm:text-base text-choco-muted leading-relaxed">
+              Тщательно очищаем сырьё и нарезаем вручную на удобные кусочки оптимального размера для собак любых пород.
+            </p>
+          </div>
+
+          <!-- Этап 2 -->
+          <div class="relative bg-white rounded-3xl p-6 sm:p-7 border border-choco/10 shadow-warm">
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl bg-mint text-white font-display font-black text-lg flex items-center justify-center shadow">
+                02
+              </span>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-mint bg-mint-light px-3 py-1 rounded-full">
+                Деликатный режим
+              </span>
+            </div>
+            <div class="rounded-2xl overflow-hidden h-44 mb-5 bg-creamDark relative">
+              <img
+                src="IMG_9124.jpg"
+                alt="Бережная сушка при щадящих температурах"
+                class="w-full h-full object-cover object-bottom scale-150"
+              />
+              <div class="absolute inset-0 bg-amber-900/15"></div>
+            </div>
+            <h3 class="font-display font-extrabold text-lg sm:text-xl text-choco mb-2">
+              Бережная сушка при щадящих температурах
+            </h3>
+            <p class="text-sm sm:text-base text-choco-muted leading-relaxed">
+              Длительная дегидратация при невысокой температуре испаряет влагу, но сохраняет витамины, аминокислоты и естественный вкус мяса.
+            </p>
+          </div>
+
+          <!-- Этап 3 -->
+          <div class="relative bg-white rounded-3xl p-6 sm:p-7 border border-choco/10 shadow-warm">
+            <div class="flex items-center justify-between mb-5">
+              <span class="w-11 h-11 rounded-2xl bg-leaf text-white font-display font-black text-lg flex items-center justify-center shadow">
+                03
+              </span>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-terra bg-terra-light px-3 py-1 rounded-full">
+                Защита свежести
+              </span>
+            </div>
+            <div class="rounded-2xl overflow-hidden h-44 mb-5 bg-creamDark relative">
+              <img
+                src="IMG_9125.jpg"
+                alt="Ручная фасовка в герметичные зип-пакеты"
+                class="w-full h-full object-cover object-center"
+              />
+            </div>
+            <h3 class="font-display font-extrabold text-lg sm:text-xl text-choco mb-2">
+              Ручная фасовка в герметичные зип-пакеты
+            </h3>
+            <p class="text-sm sm:text-base text-choco-muted leading-relaxed">
+              Проверяем каждый кусочек перед упаковкой и надёжно закрываем пакет с зип-замком, чтобы хруст оставался идеальным.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. ВИТРИНА ТОВАРОВ (ФОРМАТЫ И ЦЕНЫ) ==================== -->
+    <section id="catalog" class="py-16 sm:py-24 bg-creamDark/70 border-y border-choco/10 kraft-dots">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+          <span class="inline-block text-xs sm:text-sm font-extrabold uppercase tracking-widest text-terra bg-white px-4 py-1.5 rounded-full border border-choco/10 mb-3">
+            Витрина вкусностей
+          </span>
+          <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-[42px] text-choco leading-tight mb-4">
+            Выберите удобный формат
+          </h2>
+          <p class="text-base sm:text-lg text-choco-muted">
+            Свежая партия всегда в наличии. Нажмите «Заказать», чтобы быстро оформить отправку в WhatsApp или Telegram.
+          </p>
+        </div>
+
+        <!-- Сетка из 4 карточек -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7 items-stretch">
+
+          <!-- Карточка 1: МИНИ (100 г) -->
+          <div class="bg-white rounded-3xl p-5 sm:p-6 border border-choco/10 shadow-warm flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+            <div>
+              <!-- Фото упаковки + бейдж веса -->
+              <div class="relative rounded-2xl overflow-hidden bg-creamDark aspect-[4/4] mb-5 flex items-center justify-center p-3">
+                <img
+                  src="IMG_9121.png"
+                  alt="Упаковка Хрустяша МИНИ 100 г"
+                  class="w-3/4 h-3/4 object-cover rounded-xl shadow-md transition-transform duration-300 hover:scale-105"
+                />
+                <span class="absolute top-3 left-3 bg-choco text-white font-display font-extrabold text-xs px-3 py-1.5 rounded-xl shadow">
+                  100 г
+                </span>
+              </div>
+
+              <h3 class="font-display font-black text-xl text-choco mb-2">
+                МИНИ <span class="text-choco-light font-bold text-base">(100 г)</span>
+              </h3>
+              <p class="text-sm text-choco-muted leading-relaxed mb-5">
+                Для мелких пород, как пробник или поощрение на прогулке.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-choco/10">
+              <div class="flex items-baseline justify-between mb-4">
+                <span class="text-xs font-bold text-choco-light uppercase">Цена упаковки</span>
+                <span class="font-display font-black text-2xl sm:text-3xl text-choco">249 ₽</span>
+              </div>
+              <button
+                type="button"
+                onclick="openOrderModal('МИНИ (100 г)', 299)"
+                class="w-full py-3.5 px-5 rounded-2xl bg-creamDark hover:bg-terra text-choco hover:text-white font-display font-extrabold text-base transition-colors cursor-pointer active:scale-95"
+              >
+                Заказать
+              </button>
+            </div>
+          </div>
+
+          <!-- Карточка 2: СТАНДАРТ (300 г) — ХИТ ПРОДАЖ -->
+          <div class="relative bg-white rounded-3xl p-5 sm:p-6 border-2 border-terra shadow-warmLg flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+            <!-- Плашка Хит продаж -->
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 z-10 bg-terra text-white font-display font-extrabold text-xs uppercase tracking-wider px-4 py-1.5 rounded-full shadow-terra whitespace-nowrap">
+              ★ Хит продаж
+            </div>
+
+            <div>
+              <div class="relative rounded-2xl overflow-hidden bg-terra-light/70 aspect-[4/4] mb-5 flex items-center justify-center p-2">
+                <img
+                  src="IMG_9121.png"
+                  alt="Упаковка Хрустяша СТАНДАРТ 300 г"
+                  class="w-5/6 h-5/6 object-cover rounded-xl shadow-md transition-transform duration-300 hover:scale-105"
+                />
+                <span class="absolute top-3 left-3 bg-terra text-white font-display font-extrabold text-xs px-3 py-1.5 rounded-xl shadow">
+                  300 г
+                </span>
+              </div>
+
+              <h3 class="font-display font-black text-xl text-choco mb-2">
+                СТАНДАРТ <span class="text-terra font-extrabold text-base">(300 г)</span>
+              </h3>
+              <p class="text-sm text-choco-muted leading-relaxed mb-5">
+                Основной ходовой формат для регулярных вкусняшек.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-choco/10">
+              <div class="flex items-baseline justify-between mb-4">
+                <span class="text-xs font-bold text-choco-light uppercase">Цена упаковки</span>
+                <span class="font-display font-black text-2xl sm:text-3xl text-terra">749 ₽</span>
+              </div>
+              <button
+                type="button"
+                onclick="openOrderModal('СТАНДАРТ (300 г)', 749)"
+                class="w-full py-3.5 px-5 rounded-2xl bg-terra hover:bg-terra-dark text-white font-display font-extrabold text-base shadow-terra transition-all cursor-pointer active:scale-95"
+              >
+                Заказать
+              </button>
+            </div>
+          </div>
+
+          <!-- Карточка 3: СЕМЕЙНЫЙ (500 г) -->
+          <div class="bg-white rounded-3xl p-5 sm:p-6 border border-choco/10 shadow-warm flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+            <div>
+              <div class="relative rounded-2xl overflow-hidden bg-creamDark aspect-[4/4] mb-5 flex items-center justify-center p-1.5">
+                <img
+                  src="IMG_9121.png"
+                  alt="Упаковка Хрустяша СЕМЕЙНЫЙ 500 г"
+                  class="w-[92%] h-[92%] object-cover rounded-xl shadow-md transition-transform duration-300 hover:scale-105"
+                />
+                <span class="absolute top-3 left-3 bg-mint text-white font-display font-extrabold text-xs px-3 py-1.5 rounded-xl shadow">
+                  500 г
+                </span>
+                <span class="absolute bottom-3 right-3 bg-white/95 text-leaf font-extrabold text-[11px] px-2.5 py-1 rounded-lg shadow-sm">
+                  Выгодно
+                </span>
+              </div>
+
+              <h3 class="font-display font-black text-xl text-choco mb-2">
+                СЕМЕЙНЫЙ <span class="text-choco-light font-bold text-base">(500 г)</span>
+              </h3>
+              <p class="text-sm text-choco-muted leading-relaxed mb-5">
+                Выгодный формат для любимых хвостиков.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-choco/10">
+              <div class="flex items-baseline justify-between mb-4">
+                <span class="text-xs font-bold text-choco-light uppercase">Цена упаковки</span>
+                <span class="font-display font-black text-2xl sm:text-3xl text-choco">1190 ₽</span>
+              </div>
+              <button
+                type="button"
+                onclick="openOrderModal('СЕМЕЙНЫЙ (500 г)', 1190)"
+                class="w-full py-3.5 px-5 rounded-2xl bg-creamDark hover:bg-terra text-choco hover:text-white font-display font-extrabold text-base transition-colors cursor-pointer active:scale-95"
+              >
+                Заказать
+              </button>
+            </div>
+          </div>
+
+          <!-- Карточка 4: ПРОФИ (1000 г) -->
+          <div class="bg-white rounded-3xl p-5 sm:p-6 border border-choco/10 shadow-warm flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300">
+            <div>
+              <div class="relative rounded-2xl overflow-hidden bg-creamDark aspect-[4/4] mb-5">
+                <img
+                  src="IMG_9121.png"
+                  alt="Упаковка Хрустяша ПРОФИ 1000 г"
+                  class="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                />
+                <span class="absolute top-3 left-3 bg-leaf text-white font-display font-extrabold text-xs px-3 py-1.5 rounded-xl shadow">
+                  1000 г (1 кг)
+                </span>
+                <span class="absolute bottom-3 right-3 bg-choco text-amber-200 font-extrabold text-[11px] px-2.5 py-1 rounded-lg shadow-sm">
+                  Максимум пользы
+                </span>
+              </div>
+
+              <h3 class="font-display font-black text-xl text-choco mb-2">
+                ПРОФИ <span class="text-choco-light font-bold text-base">(1000 г)</span>
+              </h3>
+              <p class="text-sm text-choco-muted leading-relaxed mb-5">
+                Для питомников, дрессировочных площадок и самых преданных фанатов.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t border-choco/10">
+              <div class="flex items-baseline justify-between mb-4">
+                <span class="text-xs font-bold text-choco-light uppercase">Цена упаковки</span>
+                <span class="font-display font-black text-2xl sm:text-3xl text-choco">1990 ₽</span>
+              </div>
+              <button
+                type="button"
+                onclick="openOrderModal('ПРОФИ (1000 г)', 2290)"
+                class="w-full py-3.5 px-5 rounded-2xl bg-creamDark hover:bg-terra text-choco hover:text-white font-display font-extrabold text-base transition-colors cursor-pointer active:scale-95"
+              >
+                Заказать
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. БЛОК С ОТЗЫВАМИ ==================== -->
+    <section id="reviews" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <span class="inline-block text-xs sm:text-sm font-extrabold uppercase tracking-widest text-leaf bg-leaf-light px-4 py-1.5 rounded-full mb-3">
+              Отзывы хвостатых гурманов
+            </span>
+            <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-[42px] text-choco leading-tight mb-4">
+              Им уже хрустит!
+            </h2>
+            <p class="text-base sm:text-lg text-choco-muted leading-relaxed">
+              Лучшая награда для нас — видеть, как ваши собаки с удовольствием хрустят нашими лакомствами, а вы были спокойны за их здоровье.
+            </p>
+          </div>
+
+          <!-- Кнопки управления слайдером -->
+          <div class="flex items-center gap-3 self-start md:self-end">
+            <button
+              type="button"
+              id="rev-prev"
+              aria-label="Предыдущий отзыв"
+              class="w-12 h-12 rounded-2xl bg-white border border-choco/15 text-choco hover:bg-terra hover:text-white hover:border-terra flex items-center justify-center shadow-sm transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              id="rev-next"
+              aria-label="Следующий отзыв"
+              class="w-12 h-12 rounded-2xl bg-white border border-choco/15 text-choco hover:bg-terra hover:text-white hover:border-terra flex items-center justify-center shadow-sm transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Горизонтальный слайдер / сетка отзывов -->
+        <div
+          id="reviews-track"
+          class="flex lg:grid lg:grid-cols-2 gap-6 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-4"
+        >
+          <!-- Отзыв 1 -->
+          <article class="min-w-[88%] sm:min-w-[70%] lg:min-w-0 snap-start bg-white rounded-3xl p-6 sm:p-8 border border-choco/10 shadow-warm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-1 text-amber-400 text-lg" aria-label="Рейтинг 5 из 5">
+                  ★★★★★
+                </div>
+                <span class="text-xs font-extrabold text-terra bg-terra-light px-3 py-1 rounded-full">
+                  Формат 300 г
+                </span>
+              </div>
+              <p class="text-choco text-base sm:text-lg leading-relaxed font-medium mb-6">
+                «Мой корги просто сходит с ума от этого лёгкого! Очень удобно ломать на кусочки, используем на дрессировке. И главное — состав честный, никакой химии. Спасибо!»
+              </p>
+            </div>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-choco/10">
+              <div class="w-12 h-12 rounded-2xl bg-terra-light text-2xl flex items-center justify-center shrink-0">
+                🐕
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-choco">Анна и Бублик</div>
+                <div class="text-xs sm:text-sm font-semibold text-choco-light">Вельш-корги · Проверенный заказ</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Отзыв 2 -->
+          <article class="min-w-[88%] sm:min-w-[70%] lg:min-w-0 snap-start bg-white rounded-3xl p-6 sm:p-8 border border-choco/10 shadow-warm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-1 text-amber-400 text-lg" aria-label="Рейтинг 5 из 5">
+                  ★★★★★
+                </div>
+                <span class="text-xs font-extrabold text-mint bg-mint-light px-3 py-1 rounded-full">
+                  Формат 500 г
+                </span>
+              </div>
+              <p class="text-choco text-base sm:text-lg leading-relaxed font-medium mb-6">
+                «У нас французский бульдог с чувствительным пищеварением, долго искали натуральные вкусняшки без аллергии. Хрустяша зашла на ура, заказываем уже третий пакет!»
+              </p>
+            </div>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-choco/10">
+              <div class="w-12 h-12 rounded-2xl bg-mint-light text-2xl flex items-center justify-center shrink-0">
+                🐶
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-choco">Дмитрий и Бруно</div>
+                <div class="text-xs sm:text-sm font-semibold text-choco-light">Французский бульдог · Постоянный клиент</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Отзыв 3 -->
+          <article class="min-w-[88%] sm:min-w-[70%] lg:min-w-0 snap-start bg-white rounded-3xl p-6 sm:p-8 border border-choco/10 shadow-warm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-1 text-amber-400 text-lg" aria-label="Рейтинг 5 из 5">
+                  ★★★★★
+                </div>
+                <span class="text-xs font-extrabold text-leaf bg-leaf-light px-3 py-1 rounded-full">
+                  Формат 1000 г
+                </span>
+              </div>
+              <p class="text-choco text-base sm:text-lg leading-relaxed font-medium mb-6">
+                «Беру формат 1000 г для занятий на площадке. Кусочки сухие, не пачкают карманы, а собаки готовы за них выполнить любую команду с первого раза.»
+              </p>
+            </div>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-choco/10">
+              <div class="w-12 h-12 rounded-2xl bg-leaf-light text-2xl flex items-center justify-center shrink-0">
+                🦮
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-choco">Елена, кинолог и овчарка Рекс</div>
+                <div class="text-xs sm:text-sm font-semibold text-choco-light">Немецкая овчарка · Для дрессировки</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Отзыв 4 -->
+          <article class="min-w-[88%] sm:min-w-[70%] lg:min-w-0 snap-start bg-white rounded-3xl p-6 sm:p-8 border border-choco/10 shadow-warm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-1 text-amber-400 text-lg" aria-label="Рейтинг 5 из 5">
+                  ★★★★★
+                </div>
+                <span class="text-xs font-extrabold text-choco bg-creamDark px-3 py-1 rounded-full">
+                  Формат 100 г
+                </span>
+              </div>
+              <p class="text-choco text-base sm:text-lg leading-relaxed font-medium mb-6">
+                «Взяли на пробу пакетик 100 г для нашего мопса — теперь при одном шелесте зип-пакета бежит из другой комнаты! Запах натуральный, кусочки аккуратные.»
+              </p>
+            </div>
+            <div class="flex items-center gap-3.5 pt-4 border-t border-choco/10">
+              <div class="w-12 h-12 rounded-2xl bg-terra-light text-2xl flex items-center justify-center shrink-0">
+                🐕
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-choco">Мария и Пончик</div>
+                <div class="text-xs sm:text-sm font-semibold text-choco-light">Мопс · Первый заказ</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. БЛОК «ДОСТАВКА И ОПЛАТА» ==================== -->
+    <section id="delivery" class="py-16 sm:py-24 bg-creamDark/65 border-y border-choco/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+          <span class="inline-block text-xs sm:text-sm font-extrabold uppercase tracking-widest text-mint bg-mint-light px-4 py-1.5 rounded-full mb-3">
+            Быстро и удобно
+          </span>
+          <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-[42px] text-choco leading-tight">
+            Доставим с заботой
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Доставка по городу -->
+          <div class="bg-white rounded-3xl p-7 sm:p-8 border border-choco/10 shadow-warm">
+            <div class="w-14 h-14 rounded-2xl bg-terra-light text-terra flex items-center justify-center mb-5">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-3">
+              Доставка по городу
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Курьером до двери (от 1 до 2 дней). Стоимость — <span class="font-bold text-choco">[расчитывается индивидуально] ₽</span>. Бесплатно при заказе от <span class="font-bold text-leaf">[от 2000] ₽</span>.
+            </p>
+          </div>
+
+          <!-- Доставка по России -->
+          <div class="bg-white rounded-3xl p-7 sm:p-8 border border-choco/10 shadow-warm">
+            <div class="w-14 h-14 rounded-2xl bg-mint-light text-mint flex items-center justify-center mb-5">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-3">
+              Доставка по России
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              Почта России или СДЭК (от 2 до 7 дней). Стоимость рассчитывается по тарифам перевозчика.
+            </p>
+          </div>
+
+          <!-- Оплата -->
+          <div class="bg-white rounded-3xl p-7 sm:p-8 border border-choco/10 shadow-warm">
+            <div class="w-14 h-14 rounded-2xl bg-leaf-light text-leaf flex items-center justify-center mb-5">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-extrabold text-xl text-choco mb-3">
+              Оплата
+            </h3>
+            <p class="text-choco-muted leading-relaxed">
+              При получении (наличными или картой) либо по безопасной ссылке.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ (FAQ) ==================== -->
+    <section id="faq" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="inline-block text-xs sm:text-sm font-extrabold uppercase tracking-widest text-terra bg-terra-light px-4 py-1.5 rounded-full mb-3">
+            Полезно знать
+          </span>
+          <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-[42px] text-choco leading-tight">
+            Отвечаем на ваши вопросы
+          </h2>
+        </div>
+
+        <div class="space-y-4" id="faq-list">
+          <!-- Вопрос 1 -->
+          <div class="faq-item open bg-white rounded-3xl border border-choco/10 shadow-warm overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full flex items-center justify-between gap-4 p-6 sm:p-7 text-left cursor-pointer focus:outline-none"
+            >
+              <span class="font-display font-extrabold text-lg sm:text-xl text-choco">
+                С какого возраста можно давать лёгкое?
+              </span>
+              <span class="faq-icon w-9 h-9 rounded-full bg-creamDark text-choco font-bold text-xl flex items-center justify-center shrink-0 transition-all duration-300">
+                +
+              </span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 text-choco-muted text-base sm:text-lg leading-relaxed border-t border-choco/5 pt-4">
+                  С 3–4 месяцев, когда у щенка стабилизируется пищеварение. Это отличная награда для малышей.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 2 -->
+          <div class="faq-item bg-white rounded-3xl border border-choco/10 shadow-warm overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full flex items-center justify-between gap-4 p-6 sm:p-7 text-left cursor-pointer focus:outline-none"
+            >
+              <span class="font-display font-extrabold text-lg sm:text-xl text-choco">
+                Это твёрдое? Собака не поранится?
+              </span>
+              <span class="faq-icon w-9 h-9 rounded-full bg-creamDark text-choco font-bold text-xl flex items-center justify-center shrink-0 transition-all duration-300">
+                +
+              </span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 text-choco-muted text-base sm:text-lg leading-relaxed border-t border-choco/5 pt-4">
+                  Нет, лёгкое сухое, но хрупкое и пористое. Оно легко разламывается руками на кусочки.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 3 -->
+          <div class="faq-item bg-white rounded-3xl border border-choco/10 shadow-warm overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full flex items-center justify-between gap-4 p-6 sm:p-7 text-left cursor-pointer focus:outline-none"
+            >
+              <span class="font-display font-extrabold text-lg sm:text-xl text-choco">
+                Есть ли документы на продукцию?
+              </span>
+              <span class="faq-icon w-9 h-9 rounded-full bg-creamDark text-choco font-bold text-xl flex items-center justify-center shrink-0 transition-all duration-300">
+                +
+              </span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 text-choco-muted text-base sm:text-lg leading-relaxed border-t border-choco/5 pt-4">
+                  Да, у нас есть все необходимые документы и декларация о соответствии. Продукт полностью безопасен.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 4 -->
+          <div class="faq-item bg-white rounded-3xl border border-choco/10 shadow-warm overflow-hidden">
+            <button
+              type="button"
+              class="faq-trigger w-full flex items-center justify-between gap-4 p-6 sm:p-7 text-left cursor-pointer focus:outline-none"
+            >
+              <span class="font-display font-extrabold text-lg sm:text-xl text-choco">
+                Сколько хранится лакомство?
+              </span>
+              <span class="faq-icon w-9 h-9 rounded-full bg-creamDark text-choco font-bold text-xl flex items-center justify-center shrink-0 transition-all duration-300">
+                +
+              </span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                <div class="px-6 sm:px-7 pb-6 sm:pb-7 text-choco-muted text-base sm:text-lg leading-relaxed border-t border-choco/5 pt-4">
+                  В закрытом зип-пакете — до 18 месяцев в сухом прохладном месте.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 8. ПОДВАЛ (FOOTER) + ФИНАЛЬНЫЙ ПРИЗЫВ ==================== -->
+  <footer class="bg-choco text-cream pt-16 pb-10 relative overflow-hidden">
+    <!-- Декоративные круги -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-terra/15 rounded-full blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 bg-mint/15 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <!-- Финальный призыв (CTA-баннер) -->
+      <div class="bg-gradient-to-br from-terra to-terra-dark rounded-[2.25rem] p-8 sm:p-12 shadow-warmLg mb-14 flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left border border-white/15">
+        <div class="flex flex-col sm:flex-row items-center gap-6">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border-4 border-white bg-white shadow-lg shrink-0">
+            <img
+              src="IMG_9101.jpg"
+              alt="Логотип Хрустяша с милым мопсом"
+              class="w-full h-full object-cover"
+              onerror="this.src='https://placehold.co/150x150/FFFBF5/2C1810?text=Хрустяша'"
+            />
+          </div>
+          <div>
+            <span class="inline-block bg-white/20 text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full mb-2.5">
+              100% натуральное угощение
+            </span>
+            <h2 class="font-display font-black text-2xl sm:text-3xl lg:text-4xl text-white leading-tight max-w-xl">
+              Побалуйте своего питомца натуральным вкусом!
+            </h2>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          onclick="openOrderModal('СТАНДАРТ (300 г)', 749)"
+          class="w-full sm:w-auto shrink-0 bg-white hover:bg-cream text-choco font-display font-black text-base sm:text-lg px-8 py-4 sm:py-5 rounded-2xl shadow-xl transition-all hover:scale-105 active:scale-95 cursor-pointer"
+        >
+          Заказать лакомство
+        </button>
+      </div>
+
+      <!-- Нижняя часть подвала: реквизиты, соцсети и политика -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15 items-center">
+        <!-- Бренд и реквизиты -->
+        <div class="md:col-span-7 space-y-2 text-center md:text-left">
+          <div class="font-display font-black text-xl text-white tracking-wide">
+            ХРУСТЯША — натуральные лакомства для собак
+          </div>
+          <p class="text-sm text-cream/80">
+            ИП [Королькова А.А.]
+          </p>
+          <p class="text-sm text-cream/80">
+            ИНН: [616511664083] | ОГРНИП: [326619600169430] 
+             </p>
+          <p class="text-sm text-cream/80">
+            Адрес: [Россия, г. Ростов-на-Дону, ул.Цезаря Кунникова, 32А]
+          </p>
+        </div>
+
+        <!-- Связаться с нами: Telegram, ВК -->
+        <div class="md:col-span-5 flex flex-col items-center md:items-end gap-3">
+          <span class="text-sm font-bold text-cream/90">Связаться с нами:</span>
+          <div class="flex items-center gap-3">
+            <!-- Telegram -->
+            <a
+              href="https://t.me/xpycm_rnd/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Написать в Telegram"
+              class="w-12 h-12 rounded-2xl bg-white/10 hover:bg-[#229ED9] text-white flex items-center justify-center transition-colors"
+            >
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+            </a>
+
+            <!-- ВКонтакте -->
+            <a
+              href="https://vk.ru/xpycm_rnd"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Перейти во ВКонтакте"
+              class="w-12 h-12 rounded-2xl bg-white/10 hover:bg-[#0077FF] text-white flex items-center justify-center transition-colors"
+            >
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.862-.525-2.049-1.714-1.033-1.01-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.563c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4 8.688 4 8.247c0-.254.102-.491.593-.491h1.744c.441 0 .61.203.78.677.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.204.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.271.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/>
+              </svg>
+            </a>
+
+            <!-- ==================== МОДАЛЬНОЕ ОКНО ЗАКАЗА В МЕССЕНДЖЕР ==================== -->
+  <div
+    id="order-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-choco/70 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="order-modal-title"
+  >
+    <div class="bg-cream w-full max-w-lg rounded-[2rem] p-6 sm:p-8 border-2 border-choco/15 shadow-2xl relative animate-[fadeIn_0.2s_ease-out]">
+      <!-- Кнопка закрытия -->
+      <button
+        type="button"
+        onclick="closeOrderModal()"
+        aria-label="Закрыть окно"
+        class="absolute top-5 right-5 w-10 h-10 rounded-full bg-creamDark hover:bg-craft text-choco font-bold flex items-center justify-center transition-colors cursor-pointer"
+      >
+        ✕
+      </button>
+
+      <!-- Шапка модалки -->
+      <div class="flex items-center gap-3.5 mb-5">
+        <img
+          src="IMG_9101.jpg"
+          alt="Мопс Хрустяша"
+          class="w-14 h-14 rounded-full object-cover border-2 border-choco bg-white"
+        />
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-leaf">Быстрое оформление</span>
+          <h3 id="order-modal-title" class="font-display font-black text-xl sm:text-2xl text-choco">
+            Заказать «Хрустяшу»
+          </h3>
+        </div>
+      </div>
+
+      <!-- Выбор формата внутри модального окна -->
+      <div class="mb-5">
+        <label class="block text-xs font-extrabold uppercase tracking-wider text-choco-light mb-2">
+          Выберите формат упаковки:
+        </label>
+        <div class="grid grid-cols-2 gap-2.5" id="modal-format-buttons">
+          <button
+            type="button"
+            data-format="МИНИ (100 г)"
+            data-weight="100 г"
+            data-price="249"
+            onclick="selectModalFormat('МИНИ (100 г)', 249)"
+            class="format-pill text-left p-3 rounded-2xl border-2 border-choco/10 bg-white hover:border-terra transition-all cursor-pointer"
+          >
+            <div class="font-display font-extrabold text-sm text-choco">МИНИ (100 г)</div>
+            <div class="text-xs font-bold text-terra">249 ₽</div>
+          </button>
+
+          <button
+            type="button"
+            data-format="СТАНДАРТ (300 г)"
+            data-weight="300 г"
+            data-price="749"
+            onclick="selectModalFormat('СТАНДАРТ (300 г)', 749)"
+            class="format-pill text-left p-3 rounded-2xl border-2 border-choco/10 bg-white hover:border-terra transition-all cursor-pointer"
+          >
+            <div class="font-display font-extrabold text-sm text-choco">СТАНДАРТ (300 г)</div>
+            <div class="text-xs font-bold text-terra">749 ₽ · Хит</div>
+          </button>
+
+          <button
+            type="button"
+            data-format="СЕМЕЙНЫЙ (500 г)"
+            data-weight="500 г"
+            data-price="1190"
+            onclick="selectModalFormat('СЕМЕЙНЫЙ (500 г)', 1190)"
+            class="format-pill text-left p-3 rounded-2xl border-2 border-choco/10 bg-white hover:border-terra transition-all cursor-pointer"
+          >
+            <div class="font-display font-extrabold text-sm text-choco">СЕМЕЙНЫЙ (500 г)</div>
+            <div class="text-xs font-bold text-terra">1190 ₽</div>
+          </button>
+
+          <button
+            type="button"
+            data-format="ПРОФИ (1000 г)"
+            data-weight="1000 г"
+            data-price="1990"
+            onclick="selectModalFormat('ПРОФИ (1000 г)', 1990)"
+            class="format-pill text-left p-3 rounded-2xl border-2 border-choco/10 bg-white hover:border-terra transition-all cursor-pointer"
+          >
+            <div class="font-display font-extrabold text-sm text-choco">ПРОФИ (1000 г)</div>
+            <div class="text-xs font-bold text-terra">1990 ₽</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Предзаполненное сообщение -->
+      <div class="mb-5">
+        <div class="flex items-center justify-between mb-1.5">
+          <label for="order-message-text" class="text-xs font-extrabold uppercase tracking-wider text-choco-light">
+            Текст сообщения для заказа:
+          </label>
+          <button
+            type="button"
+            onclick="copyOrderText()"
+            class="text-xs font-extrabold text-terra hover:text-terra-dark underline cursor-pointer"
+          >
+            Скопировать текст
+          </button>
+        </div>
+        <textarea
+          id="order-message-text"
+          rows="2"
+          class="w-full rounded-2xl bg-white border border-choco/15 p-3.5 text-sm sm:text-base font-bold text-choco focus:outline-none focus:border-terra resize-none"
+        >Здравствуйте! Хочу заказать Хрустяшу формат 300 г</textarea>
+        <p id="copy-feedback" class="hidden text-xs font-extrabold text-leaf mt-1.5">
+          ✓ Текст скопирован в буфер обмена!
+        </p>
+      </div>
+
+      <!-- Кнопки перехода в мессенджеры -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a
+          id="vk-order-link"
+          href="https://vk.ru/xpycm_rnd"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center gap-2.5 bg-[#0077FF] hover:bg-[#0066DD] text-white font-display font-extrabold text-base py-4 px-5 rounded-2xl shadow-md transition-transform active:scale-95"
+        >
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.862-.525-2.049-1.714-1.033-1.01-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.563c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4 8.688 4 8.247c0-.254.102-.491.593-.491h1.744c.441 0 .61.203.78.677.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.204.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.271.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/>
+          </svg>
+          <span>Написать во ВКонтакте</span>
+        </a>
+
+        <a
+          id="telegram-order-link"
+          href="https://t.me/xpycm_rnd"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center gap-2.5 bg-[#229ED9] hover:bg-[#1c8bc0] text-white font-display font-extrabold text-base py-4 px-5 rounded-2xl shadow-md transition-transform active:scale-95"
+        >
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span>Написать в Telegram</span>
+        </a>
+      </div>
+
+      <p class="text-center text-xs text-choco-light mt-4">
+        Оплата при получении · Отвечаем в течение 10 минут
+      </p>
+
+      <!-- Контакты для связи -->
+      <div class="mt-4 pt-3.5 border-t border-choco/10 text-center text-xs text-choco-light space-y-1">
+        <div class="font-extrabold uppercase tracking-wider text-choco">Связаться с нами:</div>
+        <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+          <a href="https://vk.ru/xpycm_rnd" target="_blank" rel="noopener noreferrer" class="underline hover:text-terra">ВКонтакте</a>
+          <span>·</span>
+          <a href="mailto:xpycm_rnd@mail.ru" class="underline hover:text-terra">xpycm_rnd@mail.ru</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== МОДАЛЬНОЕ ОКНО ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ ==================== -->
+  <div
+    id="privacy-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-choco/70 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="privacy-modal-title"
+  >
+    <div class="bg-cream w-full max-w-2xl max-h-[85vh] rounded-[2rem] p-6 sm:p-8 border-2 border-choco/15 shadow-2xl flex flex-col">
+      <div class="flex items-center justify-between gap-4 pb-4 border-b border-choco/10">
+        <h3 id="privacy-modal-title" class="font-display font-black text-xl sm:text-2xl text-choco">
+          Политика конфиденциальности
+        </h3>
+        <button
+          type="button"
+          onclick="closePrivacyModal()"
+          aria-label="Закрыть политику конфиденциальности"
+          class="w-10 h-10 rounded-full bg-creamDark hover:bg-craft text-choco font-bold flex items-center justify-center shrink-0 cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="overflow-y-auto py-5 space-y-4 text-sm sm:text-base text-choco-muted leading-relaxed pr-2">
+        <p>
+          <strong>1. Общие положения.</strong> Настоящая Политика конфиденциальности персональных данных действует в отношении всей информации, которую бренд натуральных лакомств «Хрустяша» (ИП Королькова А.А., ИНН: 616511664083, ОГРНИП: 326619600169430) может получить о пользователе во время использования сайта и оформления заказа через мессенджеры.
+        </p>
+        <p>
+          <strong>2. Какие данные мы обрабатываем.</strong> При обращении для оформления заказа пользователь добровольно предоставляет имя, контактный номер телефона и адрес доставки, необходимые исключительно для согласования и отправки заказа.
+        </p>
+        <p>
+          <strong>3. Цели обработки данных.</strong> Персональные данные используются только для связи с покупателем, расчёта стоимости доставки, передачи посылки в курьерскую службу (СДЭК, Почта России) и информирования о статусе заказа.
+        </p>
+        <p>
+          <strong>4. Защита и передача данных.</strong> Мы не передаём персональные данные третьим лицам, за исключением служб доставки в объёме, необходимом для вручения заказа покупателю.
+        </p>
+      </div>
+
+      <div class="pt-4 border-t border-choco/10 flex justify-end">
+        <button
+          type="button"
+          onclick="closePrivacyModal()"
+          class="bg-terra hover:bg-terra-dark text-white font-display font-extrabold px-6 py-3 rounded-2xl transition-colors cursor-pointer"
+        >
+          Понятно
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ИНТЕРАКТИВ ==================== -->
+  <script>
+    // Настройки контактов для мессенджеров
+    const VK_PROFILE_URL = 'https://vk.ru/xpycm_rnd';
+    const TELEGRAM_USERNAME = 'xpycm_rnd'; // Никнейм в Telegram без @
+
+    // Мобильное меню
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    // Аккордеон FAQ
+    const faqTriggers = document.querySelectorAll('.faq-trigger');
+    faqTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const parentItem = trigger.closest('.faq-item');
+        const isOpen = parentItem.classList.contains('open');
+
+        // Закрываем остальные пункты для аккуратности
+        document.querySelectorAll('.faq-item').forEach((item) => {
+          item.classList.remove('open');
+        });
+
+        if (!isOpen) {
+          parentItem.classList.add('open');
+        }
+      });
+    });
+
+    // Слайдер отзывов
+    const reviewsTrack = document.getElementById('reviews-track');
+    const revPrev = document.getElementById('rev-prev');
+    const revNext = document.getElementById('rev-next');
+
+    if (reviewsTrack && revPrev && revNext) {
+      revPrev.addEventListener('click', () => {
+        reviewsTrack.scrollBy({ left: -340, behavior: 'smooth' });
+      });
+      revNext.addEventListener('click', () => {
+        reviewsTrack.scrollBy({ left: 340, behavior: 'smooth' });
+      });
+    }
+
+    // Логика модального окна заказа
+    const orderModal = document.getElementById('order-modal');
+    const orderMessageTextarea = document.getElementById('order-message-text');
+    const vkOrderLink = document.getElementById('vk-order-link');
+    const telegramOrderLink = document.getElementById('telegram-order-link');
+    const copyFeedback = document.getElementById('copy-feedback');
+
+    function updateMessengerLinks() {
+      const message = orderMessageTextarea.value.trim();
+      const encoded = encodeURIComponent(message);
+      vkOrderLink.href = VK_PROFILE_URL;
+      telegramOrderLink.href = `https://t.me/${TELEGRAM_USERNAME}?text=${encoded}`;
+    }
+
+    function selectModalFormat(formatName, price) {
+      // Извлекаем вес из названия формата (например, "300 г")
+      const weightMatch = formatName.match(/\(([^)]+)\)/);
+      const weightText = weightMatch ? weightMatch[1] : formatName;
+
+      // Обновляем активную кнопку формата в модалке
+      document.querySelectorAll('.format-pill').forEach((btn) => {
+        if (btn.dataset.format === formatName) {
+          btn.classList.remove('border-choco/10', 'bg-white');
+          btn.classList.add('border-terra', 'bg-terra-light');
+        } else {
+          btn.classList.remove('border-terra', 'bg-terra-light');
+          btn.classList.add('border-choco/10', 'bg-white');
+        }
+      });
+
+      // Формируем готовый текст сообщения по ТЗ
+      orderMessageTextarea.value = `Здравствуйте! Хочу заказать Хрустяшу формат ${weightText}`;
+      copyFeedback.classList.add('hidden');
+      updateMessengerLinks();
+    }
+
+    function openOrderModal(formatName = 'СТАНДАРТ (300 г)', price = 749) {
+      selectModalFormat(formatName, price);
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOrderModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    orderMessageTextarea.addEventListener('input', updateMessengerLinks);
+
+    // Копирование текста заказа в буфер обмена
+    function copyOrderText() {
+      orderMessageTextarea.select();
+      orderMessageTextarea.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        copyFeedback.classList.remove('hidden');
+      } catch (err) {
+        copyFeedback.textContent = 'Выделите текст выше и скопируйте вручную';
+        copyFeedback.classList.remove('hidden');
+      }
+    }
+
+    // Модальное окно политики конфиденциальности
+    const privacyModal = document.getElementById('privacy-modal');
+
+    function openPrivacyModal() {
+      privacyModal.classList.remove('hidden');
+      privacyModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePrivacyModal() {
+      privacyModal.classList.add('hidden');
+      privacyModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Закрытие модальных окон по клику вне карточки и по клавише Escape
+    [orderModal, privacyModal].forEach((modal) => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          closeOrderModal();
+          closePrivacyModal();
+        }
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeOrderModal();
+        closePrivacyModal();
+      }
+    });
+  </script>
+</body>
+</html>
